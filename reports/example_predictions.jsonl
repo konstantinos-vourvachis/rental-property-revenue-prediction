@@ -1,0 +1,6 @@
+{"input_index": 0, "property_id": "NEW-001", "period_start": "2025-07-01", "predicted_revenue": 4284.63, "currency": "USD", "revenue_period": "month", "model": "RandomForestRegressor", "trained_on": "synthetic"}
+{"input_index": 1, "property_id": "NEW-002", "period_start": "2025-01-01", "predicted_revenue": 2003.18, "currency": "USD", "revenue_period": "month", "model": "RandomForestRegressor", "trained_on": "synthetic"}
+{"input_index": 2, "property_id": "NEW-003", "period_start": "2025-01-01", "predicted_revenue": 1998.57, "currency": "USD", "revenue_period": "month", "model": "RandomForestRegressor", "trained_on": "synthetic"}
+{"input_index": 3, "property_id": 1004, "period_start": "2025-10-01", "predicted_revenue": 2818.39, "currency": "USD", "revenue_period": "month", "model": "RandomForestRegressor", "trained_on": "synthetic"}
+{"input_index": 4, "property_id": "NEW-005", "period_start": "2025-05-01", "predicted_revenue": 3707.77, "currency": "USD", "revenue_period": "month", "model": "RandomForestRegressor", "trained_on": "synthetic"}
+{"input_index": 5, "property_id": "NEW-006", "period_start": "2025-08-01", "predicted_revenue": 3083.34, "currency": "USD", "revenue_period": "month", "model": "RandomForestRegressor", "trained_on": "synthetic"}

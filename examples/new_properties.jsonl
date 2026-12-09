@@ -1,0 +1,6 @@
+{"property_id": "NEW-001", "period_start": "2025-07-01", "property_type": "House", "bedrooms": 3, "bathrooms": 2.0, "max_guests": 8, "nightly_price": 310.0, "minimum_nights": 2, "location": {"city": "Miami", "latitude": 25.78, "longitude": -80.2}, "host": {"is_superhost": true, "years_hosting": 4.5}, "amenities": ["wifi", "kitchen", "pool", "parking"]}
+{"property_id": "NEW-002", "period_start": "2025-01-01", "property_type": "Studio", "bedrooms": 0, "bathrooms": 1.0, "max_guests": 2, "nightly_price": 95.0, "location": {"city": "Austin"}, "amenities": []}
+{"property_id": "NEW-003", "period_start": "2025-01-01", "property_type": "Studio", "bedrooms": 0, "bathrooms": 1.0, "max_guests": 2, "nightly_price": 95.0, "location": {"city": "Austin"}}
+{"property_id": 1004, "period_start": "2025-10-01", "property_type": "Yurt", "bedrooms": 1, "nightly_price": 140.0, "location": {"city": "Reykjavik"}, "amenities": ["wifi", "hot_tub"]}
+{"property_id": "NEW-005", "period_start": "2025-05-01"}
+{"property_id": "NEW-006", "period_start": "2025-08-01", "property_type": "Villa", "bedrooms": 5, "bathrooms": 4.5, "max_guests": 12, "nightly_price": 640.0, "minimum_nights": 3, "host": null, "amenities": null, "currency": "USD", "revenue_period": "month"}

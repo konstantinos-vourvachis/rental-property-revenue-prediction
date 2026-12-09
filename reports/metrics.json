@@ -1,0 +1,222 @@
+{
+  "dataset": {
+    "data_source": "synthetic",
+    "synthetic": true,
+    "currency": "USD",
+    "revenue_period": "month",
+    "data_file": "data/synthetic_train.jsonl",
+    "task": "unseen-property monthly revenue estimate",
+    "seed": 42
+  },
+  "splits": {
+    "all": {
+      "records": 2415,
+      "properties": 300
+    },
+    "train": {
+      "records": 1939,
+      "properties": 240
+    },
+    "test": {
+      "records": 476,
+      "properties": 60
+    },
+    "cv_folds": [
+      {
+        "train": {
+          "records": 1551,
+          "properties": 192
+        },
+        "validation": {
+          "records": 388,
+          "properties": 48
+        }
+      },
+      {
+        "train": {
+          "records": 1551,
+          "properties": 192
+        },
+        "validation": {
+          "records": 388,
+          "properties": 48
+        }
+      },
+      {
+        "train": {
+          "records": 1551,
+          "properties": 192
+        },
+        "validation": {
+          "records": 388,
+          "properties": 48
+        }
+      },
+      {
+        "train": {
+          "records": 1551,
+          "properties": 192
+        },
+        "validation": {
+          "records": 388,
+          "properties": 48
+        }
+      },
+      {
+        "train": {
+          "records": 1552,
+          "properties": 192
+        },
+        "validation": {
+          "records": 387,
+          "properties": 48
+        }
+      }
+    ]
+  },
+  "cv": {
+    "n_folds": 5,
+    "estimators": {
+      "baseline": {
+        "mae": 1793.9796066490849,
+        "fold_maes": [
+          1792.2945103092784,
+          1607.8413917525772,
+          1741.0885051546393,
+          1853.101726804124,
+          1975.571899224806
+        ],
+        "best_params": {
+          "strategy": "median"
+        }
+      },
+      "ridge": {
+        "mae": 1156.498995582728,
+        "fold_maes": [
+          1147.1424840859306,
+          1165.3710818140885,
+          1072.5950944437557,
+          1230.4625108905848,
+          1166.9238066792807
+        ],
+        "best_params": {
+          "alpha": 0.1
+        },
+        "grid": {
+          "alpha": [
+            0.001,
+            0.01,
+            0.1,
+            1.0,
+            10.0,
+            100.0,
+            1000.0
+          ]
+        }
+      },
+      "random_forest": {
+        "mae": 1105.6427778700152,
+        "fold_maes": [
+          884.6818434278355,
+          1178.769290335052,
+          983.4522613402064,
+          1142.480876417525,
+          1338.829617829457
+        ],
+        "best_params": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "grid": {
+          "max_depth": [
+            6,
+            12,
+            null
+          ],
+          "min_samples_leaf": [
+            1,
+            5,
+            20
+          ]
+        }
+      }
+    }
+  },
+  "selected": "random_forest",
+  "holdout": {
+    "baseline_mae": 2040.642268907563,
+    "model_mae": 1223.873436659664,
+    "signed_mae_reduction": 816.7688322478989,
+    "pct_improvement": 40.02508644913779,
+    "records": 476,
+    "properties": 60
+  },
+  "segments": {
+    "property_type": [
+      {
+        "segment": "Apartment",
+        "records": 118,
+        "properties": 14,
+        "baseline_mae": 1734.8547457627117,
+        "model_mae": 623.9944072033901
+      },
+      {
+        "segment": "House",
+        "records": 102,
+        "properties": 11,
+        "baseline_mae": 2060.3919607843136,
+        "model_mae": 1839.644338235296
+      },
+      {
+        "segment": "Condo",
+        "records": 87,
+        "properties": 12,
+        "baseline_mae": 2688.4316091954024,
+        "model_mae": 1298.985064367816
+      },
+      {
+        "segment": "Cabin",
+        "records": 55,
+        "properties": 7,
+        "baseline_mae": 1243.0012727272729,
+        "model_mae": 900.0630900000001
+      },
+      {
+        "segment": "Loft",
+        "records": 46,
+        "properties": 5,
+        "baseline_mae": 1909.0715217391303,
+        "model_mae": 1559.0478608695646
+      },
+      {
+        "segment": "Studio",
+        "records": 28,
+        "properties": 5,
+        "baseline_mae": 2442.905357142858,
+        "model_mae": 342.47868035714356
+      },
+      {
+        "segment": "Villa",
+        "records": 23,
+        "properties": 3,
+        "baseline_mae": 2927.67,
+        "model_mae": 2711.519102173912
+      },
+      {
+        "segment": "(missing)",
+        "records": 12,
+        "properties": 2,
+        "baseline_mae": 1227.2625,
+        "model_mae": 576.453316666666
+      },
+      {
+        "segment": "Treehouse",
+        "records": 5,
+        "properties": 1,
+        "baseline_mae": 3186.4120000000003,
+        "model_mae": 1637.1077900000005
+      }
+    ]
+  },
+  "weighting": "record"
+}
